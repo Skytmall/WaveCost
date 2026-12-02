@@ -1,0 +1,6 @@
+﻿PyQt6
+PyQt6-WebEngine
+lightweight-charts==2.1
+pandas>=2.2.3,<3.0
+numpy
+yfinance
