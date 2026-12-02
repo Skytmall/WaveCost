@@ -10,3 +10,11 @@ __pycache__/
 *.bak
 *.log
 .env
+
+build/
+dist/
+*.spec
+*.bak
+*.log
+.venv/
+__pycache__/
